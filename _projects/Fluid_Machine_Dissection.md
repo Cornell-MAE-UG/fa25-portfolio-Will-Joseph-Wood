@@ -1,9 +1,9 @@
 ---
 layout: project
 title: Fluid Machine Dissection
-description: Dissection of BLANK
+description: Dissection of Tiller
 technologies: [calculator]
 image: "assets/images/radio-machine-cad.jpg"
 ---
 
-STUFF
+Taking apart a tiller for fluids :D
