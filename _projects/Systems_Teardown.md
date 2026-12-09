@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Linear Mechanical Saw Teardown
-description: Class project with Truss Analysis
+description: Teardown of a mechanical saw and analysis of system
 technologies: [Oscilloscope, Linear Saw, Screwdriver, Volt Meter]
 image: "assets/images/image.png"
 ---
